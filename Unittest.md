@@ -1,26 +1,26 @@
 # Unittests 
 
-Voor de ExpressJS server zijn er ook special unittests gemaakt. Deze zijn gemaakt met Mocha, Chai en Supertest.
+For the expressJs server there were made a few unittests. These test are made using mocha, chai and supertest.
 
-Om de unittest te runnen, ga naar de hoofdfolder van de server in een commandline en type ``npm test``
+To run the unittest, go to the root folder of the server using a commandline, and type: ``npm test``
 
-Hierna worden er 13 verschillende tests uitgevoerd:
+After this commando there will be 13 tests executed.
 
 * Homepagina
-* Stem pagina
-* Stemmen op rood
-* Stemmen op blauw
-* Fout gestemd
-* Raspberry pi kwestie en vraag
+* Vote page
+* Vote on red
+* Vote on blue
+* Wrong vote
+* Raspberry pi question en answers
 * Check & Update red and blue
-* Faal bij een slechte input 
-* Nieuwe kwestie formulier
-* Submit nieuwe kwestie formulier
-* Submit nieuwe kwestie formulier met fout wachtwoord
-* Post naar /nieuwe_vraag zonder data.
-* Resultaten bekijken
+* Fail updating with bad input
+* New question form
+* Submit new question form
+* Submit new question form with wrong password
+* Post to /nieuwe_vraag wihtout data.
+* Check results
 
 
-De unittest kun je hier vinden: [test/appTest.js](https://git.fhict.nl/I393504/paaspop-rvb/blob/master/Server/test/appTest.js)
+You can find the unittest file here: [test/appTest.js](https://git.fhict.nl/I393504/paaspop-rvb/blob/master/Server/test/appTest.js)
 
-*Voor studenten: [Deze tutorial](https://www.youtube.com/watch?v=r8sPUw4uxAI) legt het beste uit hoe deze unittests werken.*
+*For students: [This tutorial](https://www.youtube.com/watch?v=r8sPUw4uxAI) explains best how this test works and can be made.*
