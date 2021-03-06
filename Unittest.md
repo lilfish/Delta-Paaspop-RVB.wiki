@@ -21,6 +21,6 @@ After this commando there will be 13 tests executed.
 * Check results
 
 
-You can find the unittest file here: [test/appTest.js](https://git.fhict.nl/I393504/paaspop-rvb/blob/master/Server/test/appTest.js)
+You can find the unittest file here: [test/appTest.js](https://github.com/lilfish/Delta-Paaspop-RVB/tree/master/Server/test/appTest.js)
 
 *For students: [This tutorial](https://www.youtube.com/watch?v=r8sPUw4uxAI) explains best how this test works and can be made.*
